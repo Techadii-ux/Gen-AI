@@ -1,8 +1,12 @@
-from pydantic import BaseModel
+from pydantic import BaseModel,EmailStr,Field
+from typing import Optional
 
 class Student(BaseModel):
 
     name : str
+    age : Optional[int] = None
+    email : EmailStr
+    cgpa : float = Field(gt=0,lt=10,default=5,description="A decimal value representing the CGPA of the student")
 
 # 1st way
 
@@ -13,7 +17,9 @@ class Student(BaseModel):
 
 # 2nd Way Dictionary Unpacking
 
-new_student = {"name":"Adii"}
+new_student = {"name":"Adii","age":"54","email":"abc@gmail.com","cgpa":9}
+
 student = Student(**new_student)
 
-print(student)
+print(student.model_dump())
+print(student.model_dump_json())

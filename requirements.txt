@@ -27,3 +27,4 @@ sentence-transformers
 streamlit
 
 pydantic
+pydantic[email]
