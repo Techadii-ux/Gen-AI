@@ -28,3 +28,7 @@ streamlit
 
 pydantic
 pydantic[email]
+
+langchain-classic
+
+grandalf
