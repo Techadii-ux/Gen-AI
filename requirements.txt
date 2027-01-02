@@ -32,3 +32,9 @@ pydantic[email]
 langchain-classic
 
 grandalf
+
+langchain-community
+
+pypdf
+
+bs4
